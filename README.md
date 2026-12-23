@@ -37,11 +37,14 @@ It contains:
 
 #### 1. Subject-wise Performance – Pie Chart
 
-![Subject-wise Performance](Pie.webp)
+<img width="600" height="600" alt="Pie" src="https://github.com/user-attachments/assets/1972eb8b-ee4e-402a-a246-ec5ad00fb8fe" />
+
+
 
 #### 2. Student Performance – Bar Chart
 
-![Student Performance](Bar.webp)
+<img width="800" height="500" alt="Bar" src="https://github.com/user-attachments/assets/4be03764-173c-4c4b-a41c-45d0664fd3cb" />
+
 
 ### Key Learning Outcomes
 - Data loading using Pandas.
